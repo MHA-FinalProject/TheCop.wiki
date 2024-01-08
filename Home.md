@@ -18,6 +18,7 @@ The Cop
 
 המשחק מיועד למחשב רגיל.
 
+![image](https://github.com/MHA-FinalProject/TheCop/assets/92233601/8718ab17-b16a-493b-9886-9a3c55599bd6)
 
 
 ![image](https://github.com/MHA-FinalProject/TheCop/assets/92233601/ab4530ef-1923-4d31-b5d7-f2492630f6ac)
