@@ -97,7 +97,7 @@ The Cop
 2. Police Inc: Tycoon police stat - נמצא בחנות play
 ![image](https://github.com/MHA-FinalProject/TheCop/assets/92233601/ef611d95-137d-4f90-b801-22722caef76d)
 
-3.   נמצא בחנות play - סימולטור שוטרים
+3.   שוטר סימולטור שוטרים - נמצא בחנות play
 
 
 
